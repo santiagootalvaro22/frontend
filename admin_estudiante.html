@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración de estudiantes</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <header class="header-nav">
+    <div class="brand-logo">
+      <img src="assets/logo quipux.png" alt="Quipux Logo">
+    </div>
+    <div class="user-profile">
+      <span>Carolina Fernández Echeverry</span>
+      <i class="fa-regular fa-circle-user profile-icon"></i>
+    </div>
+  </header>
+
+  <div class="app-container">
+    <aside class="navigation-panel">
+      <ul>
+        <li><a href="#" class="nav-active">Estudiantes</a></li>
+        <li><a href="#">Grupos</a></li>
+        <li><a href="#">Materias</a></li>
+        <li><a href="#">Evaluaciones</a></li>
+        <li><a href="#">Informes</a></li>
+      </ul>
+    </aside>
+
+    <main class="content-area">
+      <section class="main-section">
+        <div class="section-header">
+          <h2>Administración de estudiantes</h2>
+          <a href="nuevoEstudiante.html" class="btn btn-secondary">
+            <i class="fa fa-plus"></i> Nuevo registro
+          </a>
+        </div>
+
+        <form class="filter-section">
+          <div class="input-group">
+            <label for="grado">Grado</label>
+            <select id="grado" name="grado">
+              <option value="">Seleccione</option>
+              <option value="10">10</option>
+              <option value="11">11</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="grupo">Grupo</label>
+            <select id="grupo" name="grupo">
+              <option value="">Seleccione</option>
+              <option value="A">A</option>
+              <option value="B">B</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="identificacion">Identificación</label>
+            <div class="identification-inputs">
+              <select name="tipoId">
+                <option value="TI">TI</option>
+                <option value="CC">CC</option>
+              </select>
+              <input type="text" placeholder="Número documento">
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label for="estudiante">Estudiante</label>
+            <select id="estudiante" name="estudiante">
+              <option value="">Seleccionar</option>
+              <option value="camila">Camila Fernández Rojas</option>
+              <option value="juan">Juan Felipe Montoya Ríos</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-primary">Buscar</button>
+            <button type="reset" class="btn-link">Limpiar filtros</button>
+          </div>
+        </form>
+
+        <div class="table-wrapper">
+          <div class="table-header-info">
+            <span>Resultados</span>
+            <label>Mostrar
+              <select>
+                <option>4</option>
+                <option>10</option>
+                <option>25</option>
+              </select>
+            </label>
+          </div>
+
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Código <i class="fa-solid fa-sort"></i></th>
+                <th>Identificación <i class="fa-solid fa-sort"></i></th>
+                <th>Estudiante <i class="fa-solid fa-sort"></i></th>
+                <th>Grado <i class="fa-solid fa-sort"></i></th>
+                <th>Grupo <i class="fa-solid fa-sort"></i></th>
+                <th>Estado <i class="fa-solid fa-sort"></i></th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2022101</td>
+                <td>TI 1088123456</td>
+                <td>Camila Fernández Rojas</td>
+                <td>10</td>
+                <td>A</td>
+                <td>En curso</td>
+                <td>
+                  <button class="action-icon"><i class="fa-regular fa-eye"></i></button>
+                  <button onclick="abrirModal()" class="action-icon"><i class="fa-regular fa-trash-can"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>2022102</td>
+                <td>TI 1088123499</td>
+                <td>Juan Felipe Montoya Ríos</td>
+                <td>10</td>
+                <td>A</td>
+                <td>Aprobado</td>
+                <td>
+                  <button class="action-icon"><i class="fa-regular fa-eye"></i></button>
+                  <button onclick="abrirModal()" class="action-icon"><i class="fa-regular fa-trash-can"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>2022103</td>
+                <td>CC 1089456789</td>
+                <td>Luisa María Cruz Hernández</td>
+                <td>10</td>
+                <td>B</td>
+                <td>Reprobado</td>
+                <td>
+                  <button class="action-icon"><i class="fa-regular fa-eye"></i></button>
+                  <button onclick="abrirModal()" class="action-icon"><i class="fa-regular fa-trash-can"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>2022104</td>
+                <td>TI 1088120099</td>
+                <td>Ana María Bedoya López</td>
+                <td>10</td>
+                <td>B</td>
+                <td>En curso</td>
+                <td>
+                  <button class="action-icon"><i class="fa-regular fa-eye"></i></button>
+                  <button onclick="abrirModal()" class="action-icon"><i class="fa-regular fa-trash-can"></i></button>
+                </td>
+              </tr>
+              <tr>
+                <td>2022105</td>
+                <td>TI 1087013499</td>
+                <td>Santiago Sánchez Rivera</td>
+                <td>10</td>
+                <td>A</td>
+                <td>En curso</td>
+                <td>
+                  <button class="action-icon"><i class="fa-regular fa-eye"></i></button>
+                  <button onclick="abrirModal()" class="action-icon"><i class="fa-regular fa-trash-can"></i></button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="pagination-controls">
+            <span>Mostrando 1 a 5 de 150 registros</span>
+            <div class="page-numbers">
+              <button>Primero</button>
+              <button class="active">1</button>
+              <button>3</button>
+              <button>4</button>
+              <button>5</button>
+              <button>Último</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="ventana-eliminar" class="modal-container">
+    <div class="modal-header">
+      <h3>Eliminar [nombre_estudiante]</h3>
+      <button class="close-modal" onclick="cerrarModal()">&times;</button>
+    </div>
+    <p>¿Estás seguro que deseas eliminar el registro de estudiante?</p>
+    <div class="modal-actions">
+      <button onclick="cerrarModal()" class="btn-neutral">No</button>
+      <button onclick="confirmarEliminar()" class="btn-confirm">Sí, eliminar</button>
+    </div>
+  </dialog>
+
+  <script>
+    const modal = document.getElementById("ventana-eliminar");
+
+    function abrirModal() {
+      modal.showModal();
+    }
+
+    function cerrarModal() {
+      modal.close();
+    }
+
+    function confirmarEliminar() {
+      alert("Estudiante eliminado ");
+      modal.close();
+    }
+  </script>
+</body>
+</html>

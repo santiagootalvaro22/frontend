@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración Estudiantes</title>
+    <link rel="stylesheet" href="Style/style.css">
+    <link rel="stylesheet" href="Style/nuevoestudiante.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+ <header class="header-nav">
+  <div class="brand-logo">
+    <img src="Assets/Img/logo-quipux.png" alt="Quipux Logo">
+  </div>
+  <div class="user-profile">
+    <span>Carolina Fernández Echeverry</span>
+    <i class="fa fa-user-circle profile-icon"></i>
+  </div>
+</header>
+
+  <div class="app-container">
+
+    <aside class="navigation-panel">
+      <nav>
+        <ul>
+          <li class="nav-active">Estudiantes</li>
+          <li>Grupos</li>
+          <li>Materias</li>
+          <li>Evaluaciones</li>
+          <li>Informes</li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="content-area">
+      <section class="main-section">
+        <h2>Administración de estudiantes / Estudiante</h2>
+
+        <div class="info-card">
+          <h3 class="card-title">Información del estudiante</h3>
+          <form class="form-layout">
+            <div>
+              <label>Código</label>
+              <input type="text" value="2022001" readonly>
+            </div>
+            <div>
+              <label>Identificación</label>
+              <select>
+                <option>TI</option>
+                <option>CC</option>
+              </select>
+              <input type="text" placeholder="Número documento">
+            </div>
+            <div>
+              <label>Primer nombre</label>
+              <input type="text" placeholder="Ingrese el primer nombre">
+            </div>
+            <div>
+              <label>Segundo nombre (Opcional)</label>
+              <input type="text" placeholder="Ingrese el segundo nombre">
+            </div>
+            <div>
+              <label>Primer apellido</label>
+              <input type="text" placeholder="Ingrese el primer apellido">
+            </div>
+            <div>
+              <label>Segundo apellido</label>
+              <input type="text" placeholder="Ingrese el segundo apellido">
+            </div>
+            <div>
+              <label>Sexo</label>
+              <div class="radio-options">
+                <label><input type="radio" name="sexo"> Femenino</label>
+                <label><input type="radio" name="sexo"> Masculino</label>
+              </div>
+            </div>
+            <div>
+              <label>Fecha de nacimiento</label>
+              <input type="date">
+            </div>
+            <div>
+              <label>Teléfono residencia (Opcional)</label>
+              <input type="text" placeholder="Ingrese el número">
+            </div>
+            <div>
+              <label>Celular</label>
+              <input type="text" placeholder="Ingrese el número">
+            </div>
+            <div>
+              <label>Correo electrónico</label>
+              <input type="email" placeholder="ejemplo@correo.com">
+            </div>
+            <div>
+              <label>Ciudad de residencia</label>
+              <select>
+                <option>Seleccionar</option>
+              </select>
+            </div>
+            <div>
+              <label>Dirección de residencia</label>
+              <input type="text" placeholder="Ej. Carrera 12 #45-78 Piso 2">
+            </div>
+            <div>
+              <label>Grado</label>
+              <select>
+                <option>10</option>
+                <option>9</option>
+              </select>
+            </div>
+            <div>
+              <label>Grupo</label>
+              <select>
+                <option>A</option>
+                <option>B</option>
+              </select>
+            </div>
+          </form>
+        </div>
+
+        <div class="info-card">
+          <h3 class="card-title">Cursos realizados</h3>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Código</th>
+                <th>Año</th>
+                <th>Grado</th>
+                <th>Grupo</th>
+                <th>Estado</th>
+                <th>Nota promedio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2022101</td>
+                <td>2022</td>
+                <td>10</td>
+                <td>A</td>
+                <td>
+                  <select>
+                    <option>En curso</option>
+                    <option>Aprobado</option>
+                    <option>Reprobado</option>
+                  </select>
+                </td>
+                <td><input type="text" placeholder=""></td>
+              </tr>
+              <tr>
+                <td>2021102</td>
+                <td>2021</td>
+                <td>9</td>
+                <td>C</td>
+                <td>Aprobado</td>
+                <td>4.0</td>
+              </tr>
+              <tr>
+                <td>2020103</td>
+                <td>2020</td>
+                <td>9</td>
+                <td>B</td>
+                <td>Reprobado</td>
+                <td>2.4</td>
+              </tr>
+              <tr>
+                <td>2019104</td>
+                <td>2019</td>
+                <td>8</td>
+                <td>B</td>
+                <td>Aprobado</td>
+                <td>3.6</td>
+              </tr>
+              <tr>
+                <td>2018105</td>
+                <td>2018</td>
+                <td>7</td>
+                <td>A</td>
+                <td>Aprobado</td>
+                <td>3.8</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="action-buttons">   
+          <a href="admin_estudiante.html" class="btn btn-secondary">Cancelar</a>
+          <button class="btn-primary">Guardar</button>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
